@@ -1,0 +1,7 @@
+{"type":"tech","handle":"@yournextlevelnotes","tag":"MINDSET",
+ "hook":["You're not lazy.","Your plan is","too heavy."],"hook_voice":"You're not lazy. Your plan just needs too much motivation. Fix it with these three moves.",
+ "tips":[
+  {"title":"Shrink it","label":"DO THIS","box":"Make the habit so small you can't say no: 1 page, 1 push-up, 2 minutes.","voice":"Number one. Shrink it. Make the habit so small you can't say no. One page. One push-up. Two minutes."},
+  {"title":"Decide tonight","label":"DO THIS","box":"Write tomorrow's first task before bed. Morning you just starts.","voice":"Number two. Decide tonight. Write tomorrow's first task before bed, so morning you just starts."},
+  {"title":"Never miss twice","label":"DO THIS","box":"Missed a day? Fine. Just never miss two days in a row.","voice":"Number three. Never miss twice. Missed a day? That's fine. Just never miss two days in a row."}],
+ "end":["Save this for","your next slow day","Follow for more"],"end_voice":"Save this for your next slow day, and follow for more."}

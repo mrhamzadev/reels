@@ -1,0 +1,7 @@
+{"type":"tech","handle":"@yournextlevelnotes","tag":"AI TIP",
+ "hook":["Is that photo","real or","AI?"],"hook_voice":"Is that viral photo real, or A.I.? Here's how to check it in seconds.",
+ "tips":[
+  {"title":"Upload it","label":"HOW TO USE IT","box":"Open Gemini, tap Add files and upload the image. Screenshot? Crop it tight.","voice":"Step one. Open the Gemini app, tap add files, and upload the image. If it's a screenshot, crop it tight."},
+  {"title":"Ask this","label":"TRY THIS PROMPT","box":"Was this image created or edited by Google AI?","voice":"Step two. Ask: was this image created or edited by Google A.I.? Gemini checks for Google's hidden SynthID watermark."},
+  {"title":"Know the limit","label":"WHY IT MATTERS","box":"It only spots Google AI. No watermark does not prove it's real.","voice":"Step three. Know the limit. It only spots Google A.I. No watermark doesn't prove the photo is real."}],
+ "end":["Send this to someone","who believes","every viral photo"],"end_voice":"Send this to someone who believes every viral photo, and follow for a new A.I. tip every day."}
