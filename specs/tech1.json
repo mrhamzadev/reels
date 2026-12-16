@@ -1,0 +1,7 @@
+{"type":"tech","handle":"@yournextlevelnotes","tag":"AI TIP",
+ "hook":["3 AI prompts","that save you","HOURS"],"hook_voice":"Three A.I. prompts that will save you hours.",
+ "tips":[
+  {"title":"Explain it simply","box":"Explain [topic] like I'm 12, using one real-life example.","voice":"Number one. Explain it simply. Ask A.I. to explain any topic like you're twelve, using one real-life example."},
+  {"title":"Reply in seconds","box":"Write a polite, short reply to this email: [paste email]","voice":"Number two. Reply in seconds. Paste any email, and ask for a short, polite reply."},
+  {"title":"Give it a role","box":"Act as my fitness coach. Ask me 5 questions, then make a plan.","voice":"Number three. Give it a role. Tell it to act as your fitness coach, ask you five questions, then make your plan."}],
+ "end":["Save this for later","Follow for a new","AI tip every day"],"end_voice":"Save this for later, and follow for a new A.I. tip every day."}
