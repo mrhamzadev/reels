@@ -6,3 +6,6 @@
 | 2026-12-17 | videos/2026-12-16_ai_photo_check.mp4 | AI tip: check if a photo is Google AI-made with Gemini (SynthID) + limits | 18481871110139061 |
 | 2026-12-17 | videos/2026-12-16_quote_well_done.mp4 | Quote: "Well done is better than well said." — Benjamin Franklin | 18124943194952555 |
 | 2026-12-17 | videos/2026-12-16_mindset_not_lazy.mp4 | Mindset: You're not lazy, your plan is too heavy (shrink it, decide tonight, never miss twice) | 18183777964448651 |
+| 2026-12-17 | videos/2026-12-17_gemini_edit_one_thing.mp4 | AI tip: edit one object / transparent-background sticker with Nano Banana 3 in Gemini (free, 18+) | 18107985227386735 |
+| 2026-12-17 | videos/2026-12-17_quote_epictetus.mp4 | Quote: "First say to yourself what you would be; then do what you have to do." — Epictetus | 18101302763399789 |
+| 2026-12-17 | videos/2026-12-17_year_end_review.mp4 | Life lesson: 10-min year-end review (3 wins, 1 thing to stop, 1 habit for January) | 18342320119274733 |
