@@ -1,0 +1,7 @@
+{"type":"tech","handle":"@yournextlevelnotes","tag":"AI TIP",
+ "hook":["Fix ONE thing","in your photo","for free"],"hook_voice":"Want to change just one thing in a photo, and leave the rest alone? Google's new Nano Banana 3 does it for free.",
+ "tips":[
+  {"title":"Upload it","label":"HOW TO USE IT","box":"Open Gemini (18+), go to the image editor and upload your photo.","voice":"Step one. Open Gemini, go to the image editor, and upload your photo. It's free for adults, with daily limits."},
+  {"title":"Edit one object","label":"TRY THIS PROMPT","box":"Change only the mug to red. Keep everything else exactly the same.","voice":"Step two. Tap the object, or just type: change only the mug to red. Keep everything else exactly the same."},
+  {"title":"Make a sticker","label":"TRY THIS PROMPT","box":"Cut out my dog with a transparent background, sticker style.","voice":"Step three. Ask: cut out my dog with a transparent background, sticker style. Perfect for stickers and thumbnails."}],
+ "end":["Save this","and try it","tonight"],"end_voice":"Save this and try it tonight, and follow for a new A.I. tip every day."}
