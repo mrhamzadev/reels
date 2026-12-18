@@ -1,0 +1,7 @@
+{"type":"tech","handle":"@yournextlevelnotes","tag":"AI TIP",
+ "hook":["Too lazy to read","that PDF?","LISTEN to it"],"hook_voice":"Too lazy to read that long P.D.F.? Turn it into a podcast you can listen to, with a free Google tool.",
+ "tips":[
+  {"title":"Add your file","label":"HOW TO USE IT","box":"Open Gemini Notebook (ex-NotebookLM). New notebook, add your PDF.","voice":"Step one. Open Gemini Notebook, the tool that used to be called Notebook L.M. Create a new notebook and add your P.D.F."},
+  {"title":"Make the podcast","label":"HOW TO USE IT","box":"In the Studio panel tap Audio Overview, then Generate.","voice":"Step two. In the Studio panel, tap Audio Overview, then generate. Two A.I. hosts talk through your file. It's free with daily limits."},
+  {"title":"Ask the hosts","label":"TRY THIS","box":"Choose Interactive mode, tap Join and ask your question out loud.","voice":"Step three. Choose interactive mode, tap join, and ask the hosts your question out loud. Right now that works in English."}],
+ "end":["Save this","for your next","long read"],"end_voice":"Save this for your next long read, send it to a friend who's studying, and follow for a new A.I. tip every day."}

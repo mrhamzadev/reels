@@ -1,0 +1,7 @@
+{"type":"tech","handle":"@yournextlevelnotes","tag":"PRODUCTIVITY HACK",
+ "hook":["Procrastinating","right now?","Try this"],"hook_voice":"Procrastinating right now? Try these three tricks. They get you started in under five minutes.",
+ "tips":[
+  {"title":"The 2-minute rule","label":"DO THIS","box":"If it takes less than 2 minutes, do it now. Don't add it to a list.","voice":"Number one. The two minute rule. If a task takes less than two minutes, do it now. Don't add it to a list."},
+  {"title":"Start for 5 minutes","label":"DO THIS","box":"Set a 5-minute timer. You're allowed to stop when it rings.","voice":"Number two. Start for just five minutes. Set a timer, and you're allowed to stop when it rings. Most days you won't."},
+  {"title":"Hide your phone","label":"DO THIS","box":"Put it in another room, not face down on the desk.","voice":"Number three. Hide your phone. Put it in another room, not face down on your desk."}],
+ "end":["Save this","for your next","lazy day"],"end_voice":"Save this for your next lazy day, share it with a friend who needs it, and follow for more."}
