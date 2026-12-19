@@ -9,3 +9,6 @@
 | 2026-12-17 | videos/2026-12-17_gemini_edit_one_thing.mp4 | AI tip: edit one object / transparent-background sticker with Nano Banana 3 in Gemini (free, 18+) | 18107985227386735 |
 | 2026-12-17 | videos/2026-12-17_quote_epictetus.mp4 | Quote: "First say to yourself what you would be; then do what you have to do." — Epictetus | 18101302763399789 |
 | 2026-12-17 | videos/2026-12-17_year_end_review.mp4 | Life lesson: 10-min year-end review (3 wins, 1 thing to stop, 1 habit for January) | 18342320119274733 |
+| 2026-12-19 | videos/2026-12-18_pdf_to_podcast.mp4 | AI tip: turn a PDF into a podcast with Gemini Notebook (ex-NotebookLM) Audio Overview + Interactive Join | 18108798413537320 |
+| 2026-12-19 | videos/2026-12-18_quote_seneca.mp4 | Quote: "While we are postponing, life speeds by." — Seneca | 17922258492498446 |
+| 2026-12-19 | videos/2026-12-18_procrastination_hack.mp4 | Productivity hack: 2-minute rule, 5-minute timer, phone in another room | 18028477115712942 |
