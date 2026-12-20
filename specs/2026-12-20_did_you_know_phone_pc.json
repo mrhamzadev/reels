@@ -1,0 +1,7 @@
+{"type":"tech","handle":"@yournextlevelnotes","tag":"DID YOU KNOW",
+ "hook":["3 tricks","you'll use","EVERY DAY"],"hook_voice":"Did you know your phone and laptop can do this? Three tricks you'll use every single day.",
+ "tips":[
+  {"title":"Your keyboard is a trackpad","label":"HOW TO USE IT","box":"iPhone: hold the space bar, then drag. Many Android keyboards: slide along it.","voice":"Number one. Your keyboard is a trackpad. On iPhone, hold the space bar and drag to move the cursor. On many Android keyboards, just slide along the space bar."},
+  {"title":"Copy text from a photo","label":"HOW TO USE IT","box":"Android: open the photo in Google Lens. iPhone: tap Live Text. Then select the words.","voice":"Number two. You can copy text straight from a photo. On Android, open it in Google Lens. On iPhone, tap Live Text. Then select the words and copy."},
+  {"title":"Undo a closed tab","label":"HOW TO USE IT","box":"Chrome: Ctrl + Shift + T on Windows, Cmd + Shift + T on Mac.","voice":"Number three. Closed a tab by mistake? In Chrome, press control, shift, T on Windows, or command, shift, T on Mac, and it comes right back."}],
+ "end":["Save this","Share it with","your group chat"],"end_voice":"Save this, share it with your group chat, and follow for more tech tricks."}

@@ -1,0 +1,7 @@
+{"type":"tech","handle":"@yournextlevelnotes","tag":"AI TIP",
+ "hook":["Stop asking AI","for answers.","Ask it THIS."],"hook_voice":"Stop asking A.I. for answers. Make it ask you questions first. Here are three prompts that change everything.",
+ "tips":[
+  {"title":"Make it interview you","label":"TRY THIS PROMPT","box":"Before you answer, ask me 5 questions, one at a time.","voice":"Number one. Add this to any request: before you answer, ask me five questions, one at a time. The answer gets made for you, not for everyone."},
+  {"title":"Ask for options","label":"TRY THIS PROMPT","box":"Give me 3 options with pros and cons, then tell me which you'd pick.","voice":"Number two. Never take the first idea. Ask for three options with pros and cons, and which one it would pick."},
+  {"title":"Find the holes","label":"TRY THIS PROMPT","box":"Here's my plan. What could go wrong? Be brutally honest.","voice":"Number three. Paste your plan and ask: what could go wrong? Be brutally honest. It's the cheapest advisor you'll ever have."}],
+ "end":["Save this","and try it today"],"end_voice":"Save this, try it today, send it to a friend who uses A.I., and follow for a new A.I. tip every day."}
