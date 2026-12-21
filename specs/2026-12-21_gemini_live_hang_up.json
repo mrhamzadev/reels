@@ -1,0 +1,7 @@
+{"type":"tech","handle":"@yournextlevelnotes","tag":"AI TIP",
+ "hook":["Gemini now","keeps working","AFTER you hang up"],"hook_voice":"Google's Gemini Live can now keep working after you hang up. It's free. Here's how to use it.",
+ "tips":[
+  {"title":"Start a Live chat","label":"HOW TO USE IT","box":"Open the Gemini app, tap the Live button, and just talk.","voice":"Step one. Open the Gemini app on Android or iPhone, tap the Live button, and just talk."},
+  {"title":"Give it a whole job","label":"TRY THIS","box":"Compare these 3 gifts and put the best ones in a Google Doc.","voice":"Step two. Give it a whole job. Share your screen and say: compare these three gifts and put the best ones in a Google Doc."},
+  {"title":"Hang up. Get pinged.","label":"WHY IT MATTERS","box":"Lock your phone. Gemini sends a notification when it's done.","voice":"Step three. Hang up or lock your phone. Gemini keeps going and sends you a notification when it's ready. It's rolling out now, free, in over seventy languages."}],
+ "end":["Save this","and try it tonight"],"end_voice":"Save this, try it tonight, send it to a friend who's always busy, and follow for a new A.I. tip every day."}
