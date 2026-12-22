@@ -1,0 +1,7 @@
+{"type":"tech","handle":"@yournextlevelnotes","tag":"AI TIP",
+ "hook":["Stop typing.","Talk into","ANY app"],"hook_voice":"Stop typing. This free A.I. trick lets you talk, and it types for you in almost any app on your computer.",
+ "tips":[
+  {"title":"Turn it on","label":"HOW TO USE IT","box":"Claude desktop app: Settings > Desktop app > Quick write > Dictate anywhere.","voice":"Step one. Open the Claude desktop app, go to Settings, then Desktop app, and under Quick write, turn on Dictate anywhere."},
+  {"title":"Hold one key and talk","label":"TRY THIS","box":"Mac: hold Right Command. Windows: hold Right Ctrl. Let go when done.","voice":"Step two. Click into any text box, an email, a doc, a note. On Mac, hold the right Command key. On Windows, hold right Control. Talk, then let go."},
+  {"title":"It fixes your words","label":"WHY IT MATTERS","box":"Say \"3, actually make it 4\" and it types just \"4\". Free plan, in beta.","voice":"Step three. It cleans up what you said. Say meet at three, actually make it four, and it just types four. It's free, in beta, on Mac, Windows and Linux."}],
+ "end":["Save this","and stop typing","so much"],"end_voice":"Save this, send it to a friend who hates typing, and follow for a new A.I. tip every day."}

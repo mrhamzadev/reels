@@ -1,0 +1,7 @@
+{"type":"tech","handle":"@yournextlevelnotes","tag":"PRODUCTIVITY HACK",
+ "hook":["Your to-do list","is too long.","Use 1-3-5."],"hook_voice":"Your to-do list is too long. That's why nothing gets done. Try the one, three, five rule.",
+ "tips":[
+  {"title":"1 big thing","label":"DO THIS","box":"Pick ONE task that would make today a win. Do it first.","voice":"One. Pick one big task that would make today a win, and do it first, before messages."},
+  {"title":"3 medium things","label":"DO THIS","box":"Three tasks that move you forward, about 30 minutes each.","voice":"Three. Add three medium tasks that move you forward. About thirty minutes each."},
+  {"title":"5 small things","label":"DO THIS","box":"Five quick ones: a reply, a bill, a call. Done in minutes.","voice":"Five. Add five small ones. A reply, a bill, a quick call. Anything else waits until tomorrow."}],
+ "end":["Save this","Write tomorrow's","list tonight"],"end_voice":"Save this, write tomorrow's one, three, five list tonight, and follow for more productivity hacks."}
