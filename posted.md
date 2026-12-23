@@ -15,3 +15,6 @@
 | 2026-12-23 | videos/2026-12-22_claude_quick_write.mp4 | AI tip: Claude Quick write (free beta) — hold Right Cmd/Right Ctrl to dictate into any desktop app, cleans up self-corrections | 18069991589518772 |
 | 2026-12-23 | videos/2026-12-22_quote_epictetus_master.mp4 | Quote: "No man is free who is not master of himself." — Epictetus | 18351465451164925 |
 | 2026-12-23 | videos/2026-12-22_one_three_five_rule.mp4 | Productivity hack: 1-3-5 rule (1 big, 3 medium, 5 small tasks a day) | 17923844568539150 |
+| 2026-12-23 | videos/2026-12-19_canva_cora.mp4 | AI tip: Canva Cora AI agent — one prompt, a week of posts (free plan) | 18662511301047669 |
+| 2026-12-23 | videos/2026-12-19_quote_marcus_aurelius.mp4 | Quote: "Waste no more time arguing what a good man should be. Be one." — Marcus Aurelius | 17956294671056676 |
+| 2026-12-23 | videos/2026-12-19_habits_not_goals.mp4 | Mindset: one habit not 10 goals for 2027 (pick one, attach it, make it visible) | 18021114746986951 |
