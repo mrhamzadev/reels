@@ -12,3 +12,6 @@
 | 2026-12-19 | videos/2026-12-18_pdf_to_podcast.mp4 | AI tip: turn a PDF into a podcast with Gemini Notebook (ex-NotebookLM) Audio Overview + Interactive Join | 18108798413537320 |
 | 2026-12-19 | videos/2026-12-18_quote_seneca.mp4 | Quote: "While we are postponing, life speeds by." — Seneca | 17922258492498446 |
 | 2026-12-19 | videos/2026-12-18_procrastination_hack.mp4 | Productivity hack: 2-minute rule, 5-minute timer, phone in another room | 18028477115712942 |
+| 2026-12-23 | videos/2026-12-22_claude_quick_write.mp4 | AI tip: Claude Quick write (free beta) — hold Right Cmd/Right Ctrl to dictate into any desktop app, cleans up self-corrections | 18069991589518772 |
+| 2026-12-23 | videos/2026-12-22_quote_epictetus_master.mp4 | Quote: "No man is free who is not master of himself." — Epictetus | 18351465451164925 |
+| 2026-12-23 | videos/2026-12-22_one_three_five_rule.mp4 | Productivity hack: 1-3-5 rule (1 big, 3 medium, 5 small tasks a day) | 17923844568539150 |
