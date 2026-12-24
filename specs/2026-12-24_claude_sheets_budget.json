@@ -1,0 +1,7 @@
+{"type":"tech","handle":"@yournextlevelnotes","tag":"FREE AI TOOL",
+ "hook":["Your 2027 budget","in ONE prompt.","Free."],"hook_voice":"You can build your whole twenty twenty seven budget with one prompt. For free. Here's how.",
+ "tips":[
+  {"title":"Open Claude Sheets","label":"HOW TO USE IT","box":"New in Claude, rolling out to all plans, Free included. Start a new chat.","voice":"Step one. Claude Sheets just launched, and it's rolling out to every plan, including free. Open a new chat in Claude."},
+  {"title":"Ask for the sheet","label":"TRY THIS PROMPT","box":"Make a 2027 monthly budget: income, bills, savings goal, and a chart.","voice":"Step two. Type: make a twenty twenty seven monthly budget, with income, bills, a savings goal, and a chart. It builds a real sheet with working formulas."},
+  {"title":"Edit it together","label":"WHY IT MATTERS","box":"Change any number, ask for fixes, then export to Excel or CSV.","voice":"Step three. Change any number and everything updates. Ask Claude to fix a formula, then export it to Excel or C.S.V."}],
+ "end":["Save this","Start 2027","with a plan"],"end_voice":"Save this for New Year's, send it to a friend who needs a budget, and follow for a new A.I. tip every day."}
