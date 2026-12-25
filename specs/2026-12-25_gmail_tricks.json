@@ -1,0 +1,7 @@
+{"type":"tech","handle":"@yournextlevelnotes","tag":"DID YOU KNOW",
+ "hook":["3 Gmail tricks","you'll wish you","knew sooner"],"hook_voice":"Did you know Gmail can do this? Three tricks you'll wish you knew sooner.",
+ "tips":[
+  {"title":"Unsend for 30 seconds","label":"HOW TO USE IT","box":"Computer: Settings > See all settings > Undo Send > 30 seconds > Save.","voice":"Number one. Give yourself thirty seconds to unsend. On a computer, open Settings, See all settings, and set Undo Send to thirty seconds. Then save."},
+  {"title":"Write now, send later","label":"HOW TO USE IT","box":"Click the arrow next to Send, then tap Schedule send.","voice":"Number two. Writing late at night? Click the little arrow next to Send, and choose Schedule send. It goes out in the morning."},
+  {"title":"Free up storage fast","label":"TRY THIS SEARCH","box":"has:attachment larger:10M","voice":"Number three. Out of storage? Search: has attachment, larger, ten M. You'll see your biggest emails, and you can delete what you don't need."}],
+ "end":["Save this","Share it with","your group chat"],"end_voice":"Save this, share it with someone who lives in their inbox, and follow for more tech tricks."}
